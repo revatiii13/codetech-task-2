@@ -1,0 +1,40 @@
+body {
+    font-family: Arial;
+    background: #f4f6f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.chat-container {
+    width: 350px;
+    background: white;
+    padding: 15px;
+    border-radius: 6px;
+}
+
+.chat-box {
+    height: 250px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    overflow-y: auto;
+    margin: 10px 0;
+}
+
+.chat-message {
+    margin-bottom: 6px;
+}
+
+.input-box {
+    display: flex;
+}
+
+input {
+    flex: 1;
+    padding: 6px;
+}
+
+button {
+    padding: 6px 10px;
+}
